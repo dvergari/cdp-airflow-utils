@@ -1,0 +1,12 @@
+[project]
+name = "cdp-airflow-utils"
+version = "0.1.0"
+description = "Utilities package for integrating CDE Airflow with the CDP platform."
+requires-python = ">=3.10"
+dependencies = [
+    "apache-airflow==2.11.0",
+    "requests-gssapi==1.4.0"
+]
+authors = [
+    {name = "Davide Vergari", email = "dvergari@cloudera.com"}
+]
